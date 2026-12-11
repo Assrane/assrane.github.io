@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Assrane ALI</title>
+<meta name="claude:search" content="Portfolio professionnel et réflexif d’un étudiant en BUT Réseaux et Télécoms, sur fond bleu nuit avec un bleu électrique granuleux et de grands titres fins et étroits. En haut, une fenêtre montre une topologie réseau cliquable : un routeur relié à deux compétences et à six projets. Il présente sept missions que l’étudiant peut mener pour une entreprise, ses outils, puis chaque projet avec ce qu’il a appris, ce qu’il sait faire et le problème résolu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300;700&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+/* VOICE  personnel, sûr de lui, technique
+   IDEA   une page produit d’agent IA nocturne : le produit présenté, c’est moi et mon réseau
+   PICTURE une fenêtre d’application qui affiche ma topologie (routeur, 3 commutateurs UE, 9 projets)
+   COLOUR nuit #15172a, bleu électrique #2323ff granuleux, encre #ecebf5
+   TYPE   Antonio fin (titres étroits) + Instrument Sans
+   LAYOUT titre géant centré sur un soleil de lignes, fenêtre pleine largeur dessous ; fiches en grille 2 colonnes */
+:root{color-scheme:dark;--bg:#15172a;--bg2:#1c1f36;--ink:#ecebf5;--mut:#a3a5c2;--rule:#2d3150;--blue:#2323ff;--sky:#8fa8ff;--pale:#dcdcf5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Antonio','Arial Narrow',sans-serif;font-weight:300;line-height:1.02;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.tag{font-family:'Antonio','Arial Narrow',sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--pale);margin:0 0 10px}
+.grain{background-color:var(--blue);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:14px}
+.nav .me{font-family:'Antonio',sans-serif;font-weight:700;font-size:22px;line-height:.95;text-transform:uppercase;text-decoration:none}
+.nav nav{display:flex;flex-wrap:wrap;gap:2px 26px;align-items:center}
+.nav nav a{font-family:'Antonio',sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);text-decoration:none;padding:10px 0}
+.nav nav a:hover,.nav nav a:focus-visible{color:var(--ink)}
+.nav nav a.cta{background:var(--blue);color:#fff;padding:10px 16px}
+.nav nav a.cta:hover{background:#3b3bff}
+</style>
+<div class="nav" style="padding-inline:max(5vw,16px)"><div class="wrap">
+<a class="me" href="#top">Assrane<br>ALI</a>
+<nav aria-label="Sections"><a href="#offre">Ce que je fais</a><a href="#outils">Outils</a><a href="#ue1">Projets</a><a href="#bilan">Profil</a><a class="cta" href="#contact">Me contacter</a></nav>
+</div></div>
+
+<style>
+.hero{position:relative;text-align:center;padding-top:clamp(56px,8vw,120px);overflow:hidden}
+.rays{position:absolute;inset:0 0 auto 0;height:min(760px,95vw);width:100%;opacity:.5;pointer-events:none}
+.rays line{stroke:var(--pale);stroke-width:1}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(50px,11vw,148px);font-weight:200;margin-inline:auto;max-width:11ch}
+.hero .lede{max-width:52ch;margin:24px auto 0;font-size:clamp(17px,1.6vw,19px);color:var(--pale);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:center;align-items:center;margin-top:30px}
+.btn{display:inline-block;background:#fff;color:#1b1bd6;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:4px}
+.btn:hover,.btn:focus-visible{background:var(--pale)}
+.lnk{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mut);padding-bottom:2px}
+.win{margin-top:clamp(40px,5vw,64px);border:2px solid var(--blue);border-radius:10px;background:var(--bg2);text-align:left;overflow:hidden;box-shadow:0 0 0 6px color-mix(in srgb,var(--blue) 18%,transparent)}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#101225;border-bottom:1px solid var(--rule);font-size:14px;color:var(--mut)}
+.bar i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.bar .url{margin-left:14px;background:var(--bg2);border-radius:999px;padding:4px 14px;flex:1;max-width:420px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;padding:14px 18px 0;font-size:14px;color:var(--mut)}
+.legend span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.legend b{display:inline-block;width:26px;height:4px;border-radius:2px}
+.fig{position:relative;height:440px;margin:6px 12px 14px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg .cab{fill:none;stroke-width:3;stroke-linecap:round}
+svg .c1{stroke:var(--blue)}svg .c2{stroke:var(--sky)}svg .c3{stroke:var(--ink)}
+svg .sw1{fill:var(--blue)}svg .sw2{fill:var(--sky)}svg .sw3{fill:var(--ink)}
+svg .swt{fill:#fff;font:700 15px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.03em}
+svg .swt.d{fill:#15172a}
+svg .leaf rect{fill:#15172a;stroke:var(--rule);stroke-width:1.5}
+svg .leaf:hover rect,svg .leaf:focus rect{stroke:var(--pale);fill:#20244a}
+svg .leaf .k{font:700 16px 'Antonio',sans-serif;fill:var(--ink);text-transform:uppercase;letter-spacing:.03em}
+svg .leaf .s{font-size:13px;fill:var(--mut)}
+svg .rt{fill:var(--blue)}svg .rta{stroke:#fff;stroke-width:2.5;fill:none;stroke-linecap:round}
+svg .lbl{font:700 17px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.03em;fill:var(--ink);paint-order:stroke;stroke:var(--bg2);stroke-width:6px}
+svg .pk{fill:#fff}
+</style>
+<header class="band hero" id="top">
+<svg class="rays" id="rays" aria-hidden="true" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 700"></svg>
+<div class="wrap">
+<p class="tag">BUT Réseaux &amp; Télécoms · 1re année · IUT de La Réunion</p>
+<h1>Je construis et sécurise vos réseaux</h1>
+<p class="lede">Je m’appelle Assrane ALI, étudiant en 1re année de BUT Réseaux et Télécoms. Je configure et sécurise un réseau local, je gère des droits d’accès, je déploie des outils dans Docker et j’exploite l’IA pour automatiser le travail. Voici ce que je peux faire pour votre entreprise, preuves à l’appui.</p>
+<div class="btns"><a class="btn" href="#offre">Ce que je peux faire pour vous</a><a class="lnk" href="#contact">Me contacter ↓</a></div>
+<div class="win">
+<div class="bar" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="url">portfolio-but-rt.pkt · topologie</span></div>
+<div class="legend" aria-hidden="true"><span><b style="background:var(--blue)"></b>UE 1 · Administrer</span><span><b style="background:var(--ink)"></b>UE 3 · Programmer</span><span>Cliquez sur un équipement</span></div>
+<div class="fig" id="fig"><svg id="topo" role="img" aria-label="Topologie : moi au centre, relié à deux compétences et à mes sept projets"></svg></div>
+</div>
+</div>
+</header>
+
+<style>
+.offre .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;border-top:1px solid var(--rule);padding-top:clamp(40px,5vw,72px);margin-bottom:clamp(32px,4vw,56px)}
+.offre h2{font-size:clamp(48px,7vw,96px);font-weight:200}
+.offre .head p{margin:0;color:var(--mut);max-width:50ch}
+.ofg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,44px)}
+.of{border-top:1px solid var(--rule);padding:26px 0 30px}
+.of h3{font-size:clamp(28px,2.6vw,34px);margin-bottom:10px}
+.of p{margin:0 0 12px;color:var(--mut);font-size:16px}
+.of .pr{display:flex;flex-wrap:wrap;gap:8px}
+.of .pr a{font:700 14px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;border:1px solid var(--blue);color:var(--pale);padding:6px 10px;border-radius:3px}
+.of .pr a:hover,.of .pr a:focus-visible{background:var(--blue);color:#fff}
+.of.ia{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px;padding:32px 32px 34px;margin-top:8px;border-top:0;color:#fff}
+.of.ia>div p{color:#e6e6ff}
+.of.ia .tag{color:#dfe0ff}
+.of.ia .pr a{border-color:#fff;color:#fff}
+.of.ia .pr a:hover{background:#fff;color:#1b1bd6}
+.iag{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.iag li{border-top:1px solid rgba(255,255,255,.4);padding-top:14px}
+.iag h4{margin:0 0 4px;font:700 16px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.iag p{margin:0;font-size:15px;color:#e6e6ff}
+@media(max-width:760px){.of.ia,.iag{grid-template-columns:1fr}.of.ia{padding:24px 20px}}
+.tools{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:16px 40px;align-items:start}
+.tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tools li{background:var(--bg2);border:1px solid var(--rule);padding:8px 14px;border-radius:3px;font-size:15px;white-space:nowrap}
+@media(max-width:960px){.ofg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.offre .head,.ofg,.tools{grid-template-columns:1fr}}
+</style>
+<section class="band offre" id="offre" style="padding-top:0"><div class="wrap">
+<div class="head"><div><p class="tag">#0 Pour votre entreprise</p><h2>Ce que je peux faire pour vous</h2></div><p>Sept missions que je sais déjà mener, chacune prouvée par un projet réalisé en formation. Cliquez sur une preuve pour voir le détail : ce que j’ai appris, ce que je sais faire, et le problème que j’ai résolu.</p></div>
+<div class="ofg">
+<div class="of"><p class="tag">Mission 1</p><h3>Installer et sécuriser votre réseau local</h3><p>Configurer des switchs Cisco, séparer services et invités par VLAN, bloquer les prises non autorisées, administrer en SSH.</p><div class="pr"><a href="#sae102">SAÉ 1.02</a><a href="#r103">R1.03</a></div></div>
+<div class="of"><p class="tag">Mission 2</p><h3>Gérer les comptes et les droits d’accès</h3><p>Créer utilisateurs et groupes sous Linux et Windows, poser des droits NTFS et des ACL, vérifier que chacun n’accède qu’à ce qu’il doit.</p><div class="pr"><a href="#r108">R1.08</a></div></div>
+<div class="of"><p class="tag">Mission 3</p><h3>Mettre en place les services de base</h3><p>Installer un serveur DHCP sous Linux, donner l’accès à Internet par NAT, isoler les invités du reste du réseau.</p><div class="pr"><a href="#sae102">SAÉ 1.02</a></div></div>
+<div class="of"><p class="tag">Mission 4</p><h3>Sensibiliser votre équipe à la cybersécurité</h3><p>Expliquer simplement les mots de passe faibles, le phishing, les faux WiFi, avec des supports vidéo clairs.</p><div class="pr"><a href="#sae101">SAÉ 1.01</a></div></div>
+<div class="of"><p class="tag">Mission 5</p><h3>Déployer et automatiser des outils</h3><p>Installer un service dans Docker, le relier à une messagerie, automatiser des tâches en gardant les accès sous contrôle.</p><div class="pr"><a href="#sae104">SAÉ 1.04</a><a href="#hermes">Agent IA</a></div></div>
+<div class="of"><p class="tag">Mission 6</p><h3>Documenter pour que d’autres reprennent</h3><p>Rédiger des procédures pas à pas, des fiches de commandes et des tableaux symptôme, cause, solution.</p><div class="pr"><a href="#sae104">SAÉ 1.04</a><a href="#sae102">SAÉ 1.02</a></div></div>
+<div class="of ia grain"><div><p class="tag">Mission 7</p><h3>Exploiter l’IA au service de votre équipe</h3><p>Choisir le bon modèle pour la tâche, écrire des prompts précis, et brancher des plugins pour qu’un assistant agisse sur les vrais outils de l’entreprise, en gardant le contrôle des accès.</p><div class="pr"><a href="#hermes">Agent IA</a><a href="#sae104">SAÉ 1.04</a></div></div>
+<ul class="iag">
+<li><h4>Prompts</h4><p>Une demande avec contexte, contraintes et format attendu, puis j’itère sur le résultat.</p></li>
+<li><h4>Plugins et connecteurs</h4><p>Installer des plugins MCP et des connecteurs : bot Discord pour Hermes, messagerie avec Himalaya, mail et Drive avec Claude.</p></li>
+<li><h4>Agents encadrés</h4><p>Un agent dans Docker, une liste d’utilisateurs autorisés, et les commandes inconnues refusées.</p></li>
+<li><h4>Productivité</h4><p>Claude, Gemini et Obsidian pour organiser cours, comptes rendus et documentation.</p></li>
+</ul></div>
+</div>
+<div class="tools" id="outils"><div><p class="tag">#0 Outils</p><h3 style="font-size:34px">Ce que j’utilise</h3></div>
+<ul><li>Cisco IOS</li><li>Packet Tracer</li><li>Linux Debian et Kali</li><li>Windows et PowerShell</li><li>Docker</li><li>Raspberry Pi</li><li>HTML et CSS</li><li>Obsidian</li><li>Canva</li><li>Claude</li><li>Gemini</li><li>Hermes Agent</li><li>Plugins MCP</li></ul></div>
+</div></section>
+
+<style>
+.ueh .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px 64px;align-items:end;border-top:1px solid var(--rule);padding-top:clamp(40px,5vw,72px)}
+.ueh h2{font-size:clamp(72px,12vw,168px);font-weight:200}
+.ueh p{margin:0;color:var(--mut);max-width:48ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,72px) clamp(28px,4vw,56px)}
+.fi h3{font-size:clamp(34px,3.6vw,46px);margin-bottom:14px}
+.fi .ctx{margin:0 0 6px;color:var(--ink)}
+.fi .pv{margin:0 0 18px;color:var(--mut);font-size:15px}
+.fi .biz{margin:0 0 6px;font-size:16px;color:var(--pale)}
+.fi .biz b{color:#fff}
+.box{color:#fff;padding:26px 26px 20px;display:grid;gap:18px}
+.box h4{margin:0 0 6px;font:700 15px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#dfe0ff}
+.box ul{margin:0;padding-left:18px}
+.box li{margin-bottom:4px;font-size:16px}
+.box .r{border-top:1px solid rgba(255,255,255,.35);padding-top:16px}
+.nx{margin:16px 0 0;font-size:15px;color:var(--mut)}
+.grid>.fi:only-child{grid-column:1/-1}
+.grid>.fi:only-child .box{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px}
+.grid>.fi:only-child .box .r{border-top:0;padding-top:0;border-left:1px solid rgba(255,255,255,.35);padding-left:24px}
+@media(max-width:860px){.grid>.fi:only-child .box{grid-template-columns:1fr}.grid>.fi:only-child .box .r{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.35);padding-top:16px}}
+.nx b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.ueh .wrap,.grid{grid-template-columns:1fr}}
+</style>
+<section id="ue1" aria-labelledby="t1">
+<div class="band ueh" style="padding-bottom:40px"><div class="wrap"><div><p class="tag">#1 Projets · UE 1</p><h2 id="t1">Administrer</h2></div><p>Configurer, sécuriser et faire tourner un réseau : commutateurs, VLAN, services, droits sur les systèmes.</p></div></div>
+<div class="band" style="padding-top:0"><div class="wrap grid" data-ue="1"></div></div>
+</section>
+<section id="ue3" aria-labelledby="t3">
+<div class="band ueh" style="padding-bottom:40px"><div class="wrap"><div><p class="tag">#2 Projets · UE 3</p><h2 id="t3">Programmer</h2></div><p>Créer des outils pour les réseaux et télécoms : services dans Docker, agents IA, documentation.</p></div></div>
+<div class="band" style="padding-top:0"><div class="wrap grid" data-ue="3"></div></div>
+</section>
+
+<style>
+.bil{color:#fff}
+.bil h2{font-size:clamp(56px,8vw,112px);font-weight:200;margin-bottom:36px}
+.bil .tag{color:#dfe0ff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 64px}
+.bil h3{font-size:34px;margin-bottom:12px}
+.bil ul{margin:0;padding-left:20px}
+.bil li{margin-bottom:6px}
+.g4,.g3{display:grid;gap:24px 36px;margin-top:18px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4 p,.g3 p{margin:0;font-size:16px;color:#e6e6ff}
+.bil h4{margin:0 0 6px;font:700 18px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.part{margin-top:56px;padding-top:32px;border-top:1px solid rgba(255,255,255,.35)}
+@media(max-width:860px){.two,.g4,.g3{grid-template-columns:1fr}}
+</style>
+<section class="band bil grain" id="bilan"><div class="wrap">
+<p class="tag">#4 Profil</p>
+<h2>Ce que j’ai appris</h2>
+<div class="two">
+<div><h3>Mes connaissances</h3><ul><li>VLAN, trunk 802.1Q, routage inter-VLAN, Spanning Tree</li><li>DHCP, NAT/PAT, listes de contrôle d’accès</li><li>Menaces courantes : usurpation ARP/DNS, phishing, écoute réseau</li><li>Droits Linux et NTFS, Docker, IMAP et SMTP</li></ul></div>
+<div><h3>Mes capacités</h3><ul><li>Configurer et sécuriser des commutateurs Cisco</li><li>Concevoir un réseau à partir d’un besoin</li><li>Remonter d’une panne à sa cause</li><li>Déployer et documenter un service</li><li>Exploiter l’IA : prompts, plugins, agents encadrés</li></ul></div>
+</div>
+<div class="part"><h3>Comment je travaille</h3>
+<div class="g4">
+<div><h4>Documenter au fil de l’eau</h4><p>Un vault Obsidian par SAÉ, puis ce portfolio. C’est en écrivant que je comprends.</p></div>
+<div><h4>La sécurité comme réflexe</h4><p>Ports, droits, mots de passe, tokens : je me pose la question à chaque projet.</p></div>
+<div><h4>Tester pour prouver</h4><p>Tests d’accès avec plusieurs comptes en R1.08, plan de 13 tests en SAÉ 1.02.</p></div>
+<div><h4>Travailler à deux</h4><p>Avec René, et en binôme sur la SAÉ 1.02 : se répartir les sujets, mettre en commun.</p></div>
+</div></div>
+<div class="part"><h3>Ce que je développe en ce moment</h3>
+<div class="g3">
+<div><h4>La régularité</h4><p>Mes journaux de bord sont encore vides : noter chaque séance, pas seulement à la fin.</p></div>
+<div><h4>Aller au bout</h4><p>Finir les tests de validation de la SAÉ 1.02, une capture par test.</p></div>
+<div><h4>Prouver en images</h4><p>Ajouter des captures de mes configurations à chaque projet.</p></div>
+</div></div>
+</div></section>
+
+<style>
+.ft .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+.ft h2{font-size:clamp(56px,8vw,112px);font-weight:200}
+.ft p{margin:14px 0 0;color:var(--mut);max-width:48ch}
+.ft dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 22px;align-items:center}
+.ft dt{font:700 15px 'Antonio',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.ft dd{margin:0;overflow-wrap:anywhere}
+.copy{font:inherit;font-size:14px;margin-left:10px;padding:6px 12px;min-height:36px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer}
+.copy:hover,.copy:focus-visible{border-color:var(--pale)}
+.end{border-top:1px solid var(--rule);color:var(--mut);font-size:14px;padding-block:22px !important}
+.end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+@media(max-width:760px){.ft .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band ft" id="contact"><div class="wrap">
+<div><p class="tag">#5 Contact</p><h2>Travaillons ensemble</h2><p>Vous avez un réseau à installer, sécuriser ou documenter ? Je souhaite mettre ces compétences au service d’une entreprise et continuer à apprendre sur le terrain. Écrivez-moi, je réponds rapidement.</p></div>
+<dl>
+<dt>Mail</dt><dd><a href="mailto:assraneali@gmail.com">assraneali@gmail.com</a><button class="copy" id="cp" type="button">Copier</button></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/assrane-ali-044b51433/">linkedin.com/in/assrane-ali-044b51433</a></dd>
+<dt>Formation</dt><dd>BUT Réseaux et Télécoms, IUT de La Réunion</dd>
+</dl>
+</div></footer>
+<div class="band end"><div class="wrap"><span>Assrane ALI · Portfolio BUT RT</span><span>2026–2027</span></div></div>
+
+<script>
+{
+const F=[
+{ue:1,id:"sae101",biz:"former les nouveaux arrivants aux bons réflexes de sécurité.",code:"SAÉ 1.01 · Cybersécurité",short:"SAÉ 1.01",sub:"Cybersécurité",t:"Expliquer une attaque, c’est la comprendre",ctx:"Catalogue de vulnérabilités : 4 vidéos de sensibilisation avec René. Les miennes : mots de passe faibles et usurpation ARP/DNS.",pv:"Vidéos, scripts, faux écrans, diaporama",a:["Le principe de l’usurpation ARP/DNS","Pourquoi un mot de passe réutilisé expose tous les comptes","Ce que HTTPS protège face à l’écoute"],s:["Vulgariser une menace pour un public non initié","Scénariser, filmer et monter une vidéo","Répartir le travail en binôme"],rl:"Ce qui m’a résisté",r:["Une attaque réseau ne se voit pas à l’écran","J’ai créé de faux écrans pour montrer chaque étape : fausse page, écran du pirate, alerte ignorée"],nx:"reproduire l’attaque ARP en labo, sur machines virtuelles."},
+{ue:1,id:"sae102",biz:"mettre en place le réseau d’un site ou d’un événement, séparé par services.",code:"SAÉ 1.02 · S’initier aux réseaux",short:"SAÉ 1.02",sub:"Réseau du salon",t:"Concevoir un réseau, c’est penser sécurité",ctx:"Réseau temporaire d’un salon du jeu vidéo à Saint-Pierre, en binôme : 3 switchs, 1 routeur, VLANs par public.",pv:"Fichier Packet Tracer, compte rendu du TP DHCP, fiche des commandes",a:["Segmenter par VLAN selon les publics","Isoler les visiteurs avec une ACL","Le rôle du NAT/PAT vers Internet"],s:["Verrouiller les ports avec port-security","N’autoriser que SSH v2 depuis le VLAN de gestion","Monter un serveur DHCP sous Debian"],rl:"Ce qui m’a résisté",r:["Packet Tracer ne gère pas SSH par clés","SSH par mot de passe en simulation, clés démontrées sur la Raspberry Pi"],nx:"dérouler mes 13 tests de validation, une capture par test."},
+{ue:1,id:"r103",biz:"configurer, dépanner et faire évoluer les switchs d’un réseau existant.",code:"R1.03 · Réseaux locaux",short:"R1.03",sub:"Switchs Cisco",t:"Du switch isolé au réseau redondant",ctx:"4 TP sur Cisco Catalyst 2960 : configuration, VLAN, routage inter-VLAN, Spanning Tree.",pv:"Fichier Packet Tracer du TP2",a:["Le rôle d’un trunk 802.1Q","Pourquoi router entre VLAN","Comment STP évite les boucles"],s:["Configurer et sécuriser un switch en ligne de commande","Créer VLAN et trunks, puis les vérifier","Lire l’état des ports STP"],rl:"Réinvesti dans",r:["La SAÉ 1.02 : VLAN de gestion 99, trunks, BPDU guard sur les ports d’accès"],nx:"utiliser STP pour ajouter de la redondance au réseau du salon."},
+{ue:1,id:"r108",biz:"gérer les comptes et les droits d’un serveur de fichiers.",code:"R1.08 · Systèmes d’exploitation",short:"R1.08",sub:"Droits et ACL",t:"Un droit mal posé est une faille",ctx:"Deux comptes rendus de TD : 6 utilisateurs en 3 groupes sous Linux et Windows, puis ACL sous Linux.",pv:"Comptes rendus TD3 et TD4 (PDF)",a:["Droits user, group, other sous Linux","Autorisations NTFS sous Windows","Le masque plafonne les droits d’une ACL"],s:["Créer comptes et groupes sous Linux et Windows","Poser et lire des ACL (setfacl, getfacl)","Prouver un droit par un test avec plusieurs comptes"],rl:"Réflexe acquis",r:["Vérifier comptes et groupes avant de poser une ACL","Sinon, elle vise un compte qui n’existe pas"],nx:"appliquer ces réflexes aux comptes d’administration des switchs."},
+{ue:3,id:"sae104",biz:"déployer un outil interne dans Docker et le documenter.",code:"SAÉ 1.04 · Se présenter sur Internet",short:"SAÉ 1.04",sub:"Identité pro",t:"Documenter, c’est apprendre deux fois",ctx:"Identité numérique professionnelle, cours de synthèse de 15 chapitres, et documentation d’Hermes : un agent IA dans Docker relié à une boîte mail.",pv:"Vault Obsidian SAÉ 1.04, documentation technique",a:["Image, conteneur et volume Docker","IMAP pour lire, SMTP pour envoyer","Mot de passe d’application et double authentification"],s:["Déployer un service dans Docker","Rédiger une documentation technique","Soigner mon identité pro : mail, LinkedIn, site"],rl:"Ce qui m’a résisté",r:["Hermes refusait de démarrer : dossier Windows monté avec des droits trop ouverts (0777)","Passage à un volume Docker nommé"],nx:"faire mon audit d’e-réputation et tenir mon journal de bord."},
+{ue:3,id:"hermes",biz:"automatiser des tâches répétitives en gardant les accès sous contrôle.",code:"Projet perso · Agent IA",short:"IA",sub:"Agent et plugins",t:"Déboguer, une erreur à la fois",ctx:"Un agent IA open source installé dans Docker, relié à un modèle d’IA, à une boîte mail et à un bot Discord.",pv:"Documentation technique, script d’installation",a:["Un token ou un mot de passe ne se partage jamais","Isoler un agent dans un conteneur limite les risques"],s:["Remonter d’un message d’erreur à sa cause","Limiter ce qu’un agent peut voir et faire"],rl:"Erreurs résolues",r:["« Out of credits » → modèle gratuit","Token d’exemple dans .env → vrai token","Guillemets cassés par PowerShell → script .ps1"],nx:"garder un tableau symptôme, cause, solution pour chaque projet."}
+];
+const li=x=>x.map(v=>`<li>${v}</li>`).join('');
+for(const u of [1,3]){
+  document.querySelector(`[data-ue="${u}"]`).innerHTML=F.filter(f=>f.ue===u).map(f=>`
+  <article class="fi" id="${f.id}">
+    <p class="tag">${f.code}</p><h3>${f.t}</h3><p class="ctx">${f.ctx}</p><p class="biz"><b>Pour une entreprise :</b> ${f.biz}</p><p class="pv">Preuves : ${f.pv}</p>
+    <div class="box grain"><div><h4>Ce que j’ai appris</h4><ul>${li(f.a)}</ul></div><div><h4>Ce que je sais faire</h4><ul>${li(f.s)}</ul></div><div class="r"><h4>${f.rl}</h4><ul>${li(f.r)}</ul></div></div>
+    ${f.nx?`<p class="nx"><b>Prochaine étape :</b> ${f.nx}</p>`:''}
+  </article>`).join('');
+}
+
+const rays=document.getElementById('rays');
+{let o='';for(let i=0;i<=70;i++){const a=Math.PI*(i/70),r=1100;o+=`<line x1="600" y1="760" x2="${(600-Math.cos(a)*r).toFixed(1)}" y2="${(760-Math.sin(a)*r).toFixed(1)}"/>`}rays.innerHTML=o}
+
+const s=document.getElementById('topo'),fig=document.getElementById('fig');
+const UE=[{n:1,l:'UE 1 · Administrer'},{n:2,l:'UE 2 · Connecter'},{n:3,l:'UE 3 · Programmer'}];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let first=true,lastW=-1;
+const curve=(x1,y1,x2,y2)=>{const m=(y1+y2)/2;return `M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`};
+const side=(x1,y1,x2,y2)=>{const m=(x1+x2)/2;return `M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`};
+const router=(x,y)=>`<g><circle class="rt" cx="${x}" cy="${y}" r="30"/><path class="rta" d="M${x-14} ${y}h28M${x} ${y-14}v28M${x+8} ${y-6}l6 6-6 6M${x-8} ${y-6}l-6 6 6 6M${x-6} ${y-8}l6-6 6 6M${x-6} ${y+8}l6 6 6-6"/></g>`;
+const swt=(u,x,y,t)=>`<text class="swt${u===1?'':' d'}" x="${x}" y="${y}" text-anchor="middle">${t}</text>`;
+const sw=(x,y,w,u)=>`<rect class="sw${u}" x="${x-w/2}" y="${y-22}" width="${w}" height="44" rx="4"/>`+swt(u,x,y+6,UE[u-1].l);
+const leaf=(f,x,y,w)=>`<a class="leaf" href="#${f.id}" aria-label="${f.short} : ${f.sub}"><rect x="${x-w/2}" y="${y-28}" width="${w}" height="56" rx="4"/><text class="k" x="${x}" y="${y-2}" text-anchor="middle">${f.short}</text><text class="s" x="${x}" y="${y+17}" text-anchor="middle">${f.sub}</text></a>`;
+const draw=()=>{
+  const W=s.clientWidth;if(W===lastW)return;lastW=W;let out='',cab=[],H;
+  if(W>=860){
+    H=440;fig.style.height=H+'px';
+    const yR=46,yS=200,yL=372,slot=W/F.length,lw=Math.min(132,slot-12);
+    const lx=F.map((f,i)=>slot*(i+.5));
+    const US=[...new Set(F.map(f=>f.ue))];
+    const sxm={};US.forEach(u=>{const xs=lx.filter((x,i)=>F[i].ue===u);sxm[u]=xs.reduce((a,b)=>a+b,0)/xs.length});
+    const rx=W/2;
+    US.forEach(u=>cab.push([`c${u}`,curve(rx,yR+30,sxm[u],yS-22)]));
+    F.forEach((f,i)=>cab.push([`c${f.ue}`,curve(sxm[f.ue],yS+22,lx[i],yL-28)]));
+    out+=cab.map(c=>`<path class="cab ${c[0]}" d="${c[1]}"/>`).join('');
+    out+=router(rx,yR)+`<text class="lbl" x="${rx+44}" y="${yR+7}">Moi · Assrane ALI</text>`;
+    US.forEach(u=>out+=sw(sxm[u],yS,Math.min(190,slot*2.4),u));
+    F.forEach((f,i)=>out+=leaf(f,lx[i],yL,lw));
+  }else{
+    const m=8,rx=m+30,swx=m+30,lw=Math.min(190,W-130),lxx=W-m-lw/2,row=66;
+    let y=110;const parts=[];
+    UE.filter(u=>F.some(f=>f.ue===u.n)).forEach(u=>{
+      const fs=F.filter(f=>f.ue===u.n);const top=y;const ys=fs.map((f,i)=>top+i*row+28);
+      const sy=(ys[0]+ys[ys.length-1])/2;
+      cab.push([`c${u.n}`,`M${rx} 70V${sy}`]);
+      fs.forEach((f,i)=>cab.push([`c${u.n}`,side(swx+26,sy,lxx-lw/2,ys[i])]));
+      parts.push({u,sy,fs,ys});y=top+fs.length*row+18;
+    });
+    H=y;fig.style.height=H+'px';
+    out+=cab.map(c=>`<path class="cab ${c[0]}" d="${c[1]}"/>`).join('');
+    out+=router(rx,40)+`<text class="lbl" x="${rx+42}" y="47">Moi · Assrane ALI</text>`;
+    parts.forEach(p=>{out+=`<rect class="sw${p.u.n}" x="${swx-26}" y="${p.sy-18}" width="52" height="36" rx="4"/>`+swt(p.u.n,swx,p.sy+6,'UE'+p.u.n);p.fs.forEach((f,i)=>out+=leaf(f,lxx,p.ys[i],lw))});
+  }
+  if(first&&!calm){out+=cab.map((c,i)=>`<circle class="pk" r="5" opacity="0"><animateMotion dur="1.1s" begin="${(0.3+i*0.12).toFixed(2)}s" fill="freeze" path="${c[1]}"/><animate attributeName="opacity" values="0;1;1;0" dur="1.1s" begin="${(0.3+i*0.12).toFixed(2)}s" fill="freeze"/></circle>`).join('')}
+  first=false;
+  s.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(fig);
+
+document.getElementById('cp').addEventListener('click',async e=>{
+  const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('assraneali@gmail.com');b.textContent='Copié'}catch(err){b.textContent='Copie impossible'}
+  setTimeout(()=>{b.textContent='Copier'},1800);
+});
+}
+</script>
+</body>
+</html>
